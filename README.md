@@ -10,6 +10,7 @@ A focused Python SDK and MCP server for the Grok Imagine Image 2.0 API through M
 
 ## Related Projects
 
+- [Grok Imagine Image 2 API on Hugging Face](https://huggingface.co/Muapi/Grok-Imagine-Image-2-API)
 - [MuAPI](https://muapi.ai) — Unified API for image, video, and audio generation across hundreds of AI models.
 - [Grok Imagine Image 2.0 on MuAPI](https://muapi.ai/grok-imagine-image-2) — Official model landing page for Grok Imagine Image 2.0 generation and editing.
 - [Grok Imagine Image 2.0 playground](https://muapi.ai/playground/grok-imagine-image-2) — Try the model in the browser when access is enabled.
